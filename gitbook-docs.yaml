@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: 코드라떼 자료구조
+  structure:
+    - type: space
+      key: space-1
+      title: 자바로 배우는 자료구조
+      path: datastructure
+      default: true
+      content:
+        directory: ./datastructure
